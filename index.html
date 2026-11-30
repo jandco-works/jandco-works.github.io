@@ -26,6 +26,12 @@ hr{border:0;border-top:2px solid var(--line);margin:56px 0}
 .feature{width:100%;border-radius:16px;margin:8px 0 24px}
 .shots{display:flex;gap:12px;overflow-x:auto;margin:12px 0}
 .shots img{height:360px;border-radius:12px}
+.shots.framed img{border:1px solid var(--line)}
+.badge{display:inline-block;vertical-align:middle;margin-left:8px;padding:2px 10px;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--muted);font-size:13px;font-weight:500;line-height:1.6;white-space:nowrap}
+.apps li{margin:6px 0}
+.apps .badge{font-size:12px;margin-left:6px}
+.video{display:block;width:100%;max-width:360px;margin:8px auto 24px;border-radius:16px;background:var(--panel)}
+.note{font-size:14px}
 .links{display:flex;gap:16px;flex-wrap:wrap;margin-top:24px}
 footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
 </style></head>
@@ -34,7 +40,11 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);font-si
 <h1>J &amp; Co.</h1>
 <p>작고 다정한 앱을 만듭니다.</p>
 <h2>앱</h2>
-<ul><li><a href="luna-timer/">루나 타이머</a> — 고양이 루나와 함께하는 타이머 · <a href="luna-timer/privacy/">개인정보처리방침</a></li></ul>
+<ul class="apps">
+<li><a href="luna-timer/">루나 타이머</a><span class="badge">출시 준비 중</span> — 고양이 루나와 함께하는 타이머 · <a href="luna-timer/privacy/">개인정보처리방침</a></li>
+<li><a href="my-log/">MY LOG</a><span class="badge">개인용</span> — 하루의 모든 기록을 한 곳에</li>
+<li><a href="ssdam/">쓰담</a><span class="badge">미공개</span> — 손글씨 숙제에 다정한 피드백을</li>
+</ul>
 
 <footer>© 2026 J &amp; Co.</footer>
 </main></body></html>
